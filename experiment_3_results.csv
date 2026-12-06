@@ -1,0 +1,2 @@
+Model,Accuracy,ROC_AUC,Average_Precision,Sensitivity,Specificity,Precision,TN,FP,FN,TP
+AutoPrognosis - Randomized Labels,0.46,0.3220338983050848,0.3127518096188524,0.07317073170731707,0.7288135593220338,0.15789473684210525,43,16,38,3
