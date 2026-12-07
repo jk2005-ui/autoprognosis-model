@@ -22,11 +22,11 @@ def main():
     # Use a fixed random seed for reproducibility.
     rng = np.random.default_rng(42)
     missing_train = rng.choice(X_train.index, size=int(0.2 * len(X_train)), replace=False)
-    missing_test = rng.choice(X_test.index, size=int(0.2 * len(X_test)), replace=False)
+    missing_test = rng.choice(X_test.i.ndex, size=int(0.2 * len(X_test)), replace=False)
 
     # Remove both current FC and FC change because FC change is derived
     # from current and previous FC. Keeping it would reveal missing FC.
-    X_train.loc[missing_train, ["FC_Current", "FC_Change"]] = np.nan
+    X_train.loc[missing_train, ["FC_Current", "FC_Change"]] = np.nan # replace generated vals with NaN to simulate missing data
     X_test.loc[missing_test, ["FC_Current", "FC_Change"]] = np.nan
 
     print("Missing training values:")
